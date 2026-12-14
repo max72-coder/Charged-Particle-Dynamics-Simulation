@@ -34,6 +34,8 @@ The adaptive RK45 cases are validated against analytical trajectories or expecte
 ### Representative figures
 
 ![Magnetic trajectory](figures/01_magnetic.png)
+<img width="609" height="624" alt="image" src="https://github.com/user-attachments/assets/577d516f-ec15-4d2c-88e3-33b463f94938" />
+
 ![Helical motion](figures/03_helical.png)
 ![Crossed fields](figures/04_exb.png)
 ![Species comparison](figures/05_species.png)
@@ -73,6 +75,3 @@ This is a collisionless, nonrelativistic single-particle test problem in uniform
 - SciPy physical constants: https://docs.scipy.org/doc/scipy/reference/constants.html
 - Classical fourth-order Runge-Kutta method: standard numerical integration literature.
 
-## Development note
-
-The project was built through six student-run Colab experiments with AI-assisted code and explanations. This repository reorganizes and independently reruns those experiments for reproducibility. Review and understand the implementation and verify the report before presenting the work in an interview.
