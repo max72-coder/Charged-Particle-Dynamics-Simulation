@@ -35,10 +35,17 @@ The adaptive RK45 cases are validated against analytical trajectories or expecte
 
 ![Magnetic trajectory](figures/01_magnetic.png)
 <img width="609" height="624" alt="image" src="https://github.com/user-attachments/assets/577d516f-ec15-4d2c-88e3-33b463f94938" />
+<img width="790" height="590" alt="image" src="https://github.com/user-attachments/assets/a14279c5-cec1-4bc9-b71c-24d00aa3cf73" />
 
 ![Helical motion](figures/03_helical.png)
+<img width="767" height="810" alt="image" src="https://github.com/user-attachments/assets/0f72f1c8-c24b-4e69-9a3f-d4be42b3c75a" />
+
 ![Crossed fields](figures/04_exb.png)
+<img width="1189" height="490" alt="image" src="https://github.com/user-attachments/assets/c908b2aa-3450-4521-9018-c63d7a4c84a4" />
+
 ![Species comparison](figures/05_species.png)
+<img width="1289" height="489" alt="image" src="https://github.com/user-attachments/assets/88bbfc69-f959-4e76-b0c7-e6075f6f30ff" />
+
 ![RK4 convergence](figures/06_convergence.png)
 
 ## Reproduce the project
